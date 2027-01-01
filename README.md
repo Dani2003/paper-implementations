@@ -16,3 +16,4 @@ Clean-room PyTorch implementations and empirical reproductions of core machine l
 | 8 | [Implementation_of_MetaPEFT_Parameter_Efficient_Fine_Tuning.ipynb](notebooks/Implementation_of_MetaPEFT_Parameter_Efficient_Fine_Tuning.ipynb) | Meta-learning for parameter-efficient fine-tuning (MetaPEFT). |
 | 9 | [Implementation_of_SAE_Plus_Plus_Reproduction.ipynb](notebooks/Implementation_of_SAE_Plus_Plus_Reproduction.ipynb) | Sparse Autoencoder (SAE++) reproduction for mechanistic interpretability. |
 | 10 | [contextual_truth_representation_steering.ipynb](notebooks/contextual_truth_representation_steering.ipynb) | Contextual truth representation steering for LLM alignment and truthfulness. |
+| 11 | [exact_unlearning_tabular_mdp.ipynb](notebooks/exact_unlearning_tabular_mdp.ipynb) | Exact unlearning in tabular MDPs via TV-stable binary tree learners, measuring minimax regret bounds and unlearning cost ratios. |
